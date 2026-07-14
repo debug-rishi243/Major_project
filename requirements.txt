@@ -1,0 +1,8 @@
+pyttsx3
+SpeechRecognition
+wikipedia
+pygame
+gTTS
+# Optional (Windows): PyAudio is required for microphone input. On Windows, install via pipwin:
+#   pip install pipwin; pipwin install pyaudio
+# If using microphone and PyAudio is available, SpeechRecognition can capture audio from the mic.
